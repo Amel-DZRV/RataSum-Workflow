@@ -28,22 +28,24 @@ Design mockups are exported as image files into a `design-mockups/` folder next 
 
 ## Phases
 
+Each phase's prompt is a file named `Phase{N}-{Name}Prompt.md`.
+
 ### Phase 1: Brainstorming
 
-- Use Claude Voice to brainstorm a new or update the existing feature.
+- Use Claude Voice with the prompt from `Phase1-BrainstormingPrompt.md` to brainstorm a new or update the existing feature.
 - Name the feature and generate the specification document, filling the brainstorm sections.
 - Move to phase 2 by sending the specification to Claude Code.
 
 ### Phase 2: Codebase check
 
-- Use Claude Code to read the repo and check that the feature doesn't exist yet and that no existing feature already contains these functionalities.
+- Use Claude Code with the prompt from `Phase2-CodebaseCheckPrompt.md` to read the repo and check that the feature doesn't exist yet and that no existing feature already contains these functionalities.
 - Add one line to the specification recording the result: either that it was verified that nothing like this exists, or what already exists. This shows the step was done.
 - If nothing like it exists, move to phase 3 with the same specification, by sending it to Claude Design.
 - If the feature exists fully or partially, go back to phase 1 to rework the idea. It is no longer a new idea, it is an update to an existing feature.
 
 ### Phase 3: Design creation
 
-- Use Claude Design with the prompt from `<file name to be added>`.
+- Use Claude Design with the prompt from `Phase3-DesignCreationPrompt.md` (to be written).
 - Add the design sections to the specification: design mockups, screen interactions and screen functionality.
 - Export the design mockups as image files into the `design-mockups/` folder next to the specification and link them from the design mockups section.
 - Move to phase 4 by sending the specification to Claude Code.
@@ -59,7 +61,7 @@ Design mockups are exported as image files into a `design-mockups/` folder next 
 - Create the app on a real device.
 - Test thoroughly.
 
-Only phase 1 has its prompt so far. The other phases get detailed one by one.
+Phases 1 and 2 have their prompts so far. The other phases get detailed one by one.
 
 ## To add later
 
@@ -70,5 +72,6 @@ Only phase 1 has its prompt so far. The other phases get detailed one by one.
 
 ## Files
 
-- `BrainstormSetupPrompt.md`: paste into a project's instructions for the voice brainstorm (phase 1).
+- `Phase1-BrainstormingPrompt.md`: paste into a project's instructions for the voice brainstorm.
+- `Phase2-CodebaseCheckPrompt.md`: give to Claude Code, with the path to the specification filled in.
 - `SpecificationTemplate.md`: the headings of the specification document, grouped by the phase that fills them.
