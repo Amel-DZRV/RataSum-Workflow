@@ -17,13 +17,13 @@ Starting point for now: an existing, working app where a feature is added or cha
 
 - Use Claude Voice to brainstorm a new or update the existing feature.
 - Generate a feature overview document.
-- Move to phase 2 with the feature overview document.
+- Move to phase 2 by sending the feature overview document to Claude Code.
 
 ### Phase 2: Codebase check
 
-- Check the feature overview document against the existing codebase for conflicts with current code or other features.
-- Update the feature overview document with anything the check turns up.
-- Move to phase 3 by sending the feature overview document to Claude Design.
+- Use Claude Code to read the repo and check that the feature doesn't exist yet and that no existing feature already contains these functionalities.
+- Add one line to the feature overview document recording the result, for example that it was verified that nothing like this exists, or that it exists partially. This shows the step was done.
+- If the check passes, move to phase 3 with the same feature overview document, by sending it to Claude Design.
 
 ### Phase 3: Design creation
 
