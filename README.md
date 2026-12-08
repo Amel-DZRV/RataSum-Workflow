@@ -53,7 +53,7 @@ Each phase's prompt is a file named `Phase{N}-{Name}Prompt.md`.
 ### Phase 4: Development
 
 - Use Claude Code with the Scruffy plugin's feature lane, entered through `/scruffy:take`, with the specification as input.
-- The feature lane's product/business and design/architecture councils (its steps 2 and 3) are skipped or shortened, because phases 1 to 3 already cover them. Scruffy needs a small change to accept the specification as input. Not done yet.
+- The feature lane's product/business and design/architecture councils (its steps 2 and 3) still run, on the specification, as a second opinion from different angles. They catch what the brainstorm and the design missed. Scruffy needs a small change so the councils review the specification instead of starting from a bare idea. Not done yet.
 - The engineering part runs as the feature lane defines it: seam check, a plan per platform, the go gate where you approve the plan, parallel developer benches, review, QA and a PR.
 - Record what was built and what was deferred in the specification.
 - Move to phase 5 by building the app on a real device.
