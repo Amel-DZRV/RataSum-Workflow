@@ -26,6 +26,17 @@ Where it lives: the specification is committed to the repo of the app it belongs
 
 Design mockups are exported as image files into a `design-mockups/` folder next to the specification. The specification links to them and describes each screen in a few lines of text, so it reads fine without opening the images.
 
+## Setting up a new app
+
+Once per app:
+
+- Create a Claude project for the app. Paste `Phase1-BrainstormingPrompt.md` into its instructions, so voice mode follows it.
+- Add the app's design system to Claude Design. `Phase3-DesignCreationPrompt.md` tells it to use that system, in light theme only.
+- Install the Scruffy plugin and have the app's repo checked out locally.
+- Scruffy treats your own apps as `owned: yes`, which expects a Notion hub page as project truth. Create one, or expect Scruffy to name the gap and run without it.
+
+Then every feature follows the phases below.
+
 ## Phases
 
 Each phase's prompt is a file named `Phase{N}-{Name}Prompt.md`.
