@@ -11,30 +11,43 @@ Starting point for now: an existing, working app where a feature is added or cha
 - Human gates: the brainstorm, the design review, and the final manual verification.
 - Every design correction becomes a rule, so the review shrinks over time.
 
+## The specification document
+
+One document per feature, named `{Feature-Name}-Specification.md`, with hyphens between words. Example: `Training-Auto-Progression-Engine-Specification.md`. The feature name is also the title of the document.
+
+It grows through the phases:
+
+- Each phase writes only its own sections and treats earlier ones as read-only.
+- If a later phase disagrees with an earlier one, it flags the conflict instead of editing. Feature decisions go back to phase 1.
+- An empty section says "n/a" and is not deleted, so a skipped section looks different from a forgotten one.
+- Claude Design returns the full specification with the earlier sections copied in unchanged, and its own sections added.
+
+The template with all headings, each marked with the phase that fills it, is still to be written.
+
 ## Phases
 
 ### Phase 1: Brainstorming
 
 - Use Claude Voice to brainstorm a new or update the existing feature.
-- Generate a feature overview document.
-- Move to phase 2 by sending the feature overview document to Claude Code.
+- Name the feature and generate the specification document, filling the brainstorm sections.
+- Move to phase 2 by sending the specification to Claude Code.
 
 ### Phase 2: Codebase check
 
 - Use Claude Code to read the repo and check that the feature doesn't exist yet and that no existing feature already contains these functionalities.
-- Add one line to the feature overview document recording the result: either that it was verified that nothing like this exists, or what already exists. This shows the step was done.
-- If nothing like it exists, move to phase 3 with the same feature overview document, by sending it to Claude Design.
+- Add one line to the specification recording the result: either that it was verified that nothing like this exists, or what already exists. This shows the step was done.
+- If nothing like it exists, move to phase 3 with the same specification, by sending it to Claude Design.
 - If the feature exists fully or partially, go back to phase 1 to rework the idea. It is no longer a new idea, it is an update to an existing feature.
 
 ### Phase 3: Design creation
 
 - Use Claude Design with the prompt from `<file name to be added>`.
-- Generate a handoff document that contains design mockups, their interaction and capabilities.
-- Move to phase 4 by sending the `feature-design-handoff.md` document to Claude Code.
+- Add the design sections to the specification: design mockups, their interaction and capabilities.
+- Move to phase 4 by sending the specification to Claude Code.
 
 ### Phase 4: Development
 
-- Use Claude Code with the "scruffy" plugin to analyze `feature-design-handoff.md`, review it with the engineering council, generate an implementation plan, and split it into smaller tasks that can be parallelized with their own teams.
+- Use Claude Code with the "scruffy" plugin to analyze the specification, review it with the engineering council, generate an implementation plan, and split it into smaller tasks that can be parallelized with their own teams.
 - Move to phase 5 by building the app on a real device.
 
 ### Phase 5: Manual verification
