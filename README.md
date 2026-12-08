@@ -17,20 +17,26 @@ Starting point for now: an existing, working app where a feature is added or cha
 
 - Use Claude Voice to brainstorm a new or update the existing feature.
 - Generate a feature overview document.
-- Move to phase 2 by sending the feature overview document to Claude Design.
+- Move to phase 2 with the feature overview document.
 
-### Phase 2: Design creation
+### Phase 2: Codebase check
+
+- Check the feature overview document against the existing codebase for conflicts with current code or other features.
+- Update the feature overview document with anything the check turns up.
+- Move to phase 3 by sending the feature overview document to Claude Design.
+
+### Phase 3: Design creation
 
 - Use Claude Design with the prompt from `<file name to be added>`.
 - Generate a handoff document that contains design mockups, their interaction and capabilities.
-- Move to phase 3 by sending the `feature-design-handoff.md` document to Claude Code.
+- Move to phase 4 by sending the `feature-design-handoff.md` document to Claude Code.
 
-### Phase 3: Development
+### Phase 4: Development
 
 - Use Claude Code with the "scruffy" plugin to analyze `feature-design-handoff.md`, review it with the engineering council, generate an implementation plan, and split it into smaller tasks that can be parallelized with their own teams.
-- Move to phase 4 by building the app on a real device.
+- Move to phase 5 by building the app on a real device.
 
-### Phase 4: Manual verification
+### Phase 5: Manual verification
 
 - Create the app on a real device.
 - Test thoroughly.
@@ -39,7 +45,6 @@ Only phase 1 has its prompt so far. The other phases get detailed one by one.
 
 ## To add later
 
-- **Codebase check:** scan the existing app for conflicts with current code or other features before design.
 - **Feedback loop:** crashes, usage and design corrections feed the next feature and the design rules.
 - **Analytics:** event tracking, added in the first update after release.
 - **Accessibility:** dynamic type, VoiceOver labels, contrast. Not sure it's needed for the MVP.
