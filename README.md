@@ -33,7 +33,7 @@ Once per app:
 - Create a Claude project for the app. Paste `Phase1-BrainstormingPrompt.md` into its instructions, so voice mode follows it.
 - Add the app's design system to Claude Design. `Phase3-DesignCreationPrompt.md` tells it to use that system, in light theme only.
 - Install the Scruffy plugin and have the app's repo checked out locally.
-- Scruffy treats your own apps as `owned: yes`, which expects a Notion hub page as project truth. Create one, or expect Scruffy to name the gap and run without it.
+- Scruffy keeps an own app's project docs in its repo, in `docs/` (`product.md`, `data-model.md`, `standards.md`, `decisions.md`). It creates the empty files on the first feature, and the Docs-Keeper updates them in the feature's PR.
 
 Then every feature follows the phases below.
 
