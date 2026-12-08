@@ -15,35 +15,27 @@ Starting point for now: an existing, working app where a feature is added or cha
 
 ### Phase 1: Brainstorming
 
-Voice brainstorm in the project, point by point. Output: the feature doc.
-
-Gate: you approve the feature doc.
+- Use Claude Voice to brainstorm a new or update the existing feature.
+- Generate a feature overview document.
+- Move to phase 2 by sending the feature overview document to Claude Design.
 
 ### Phase 2: Design creation
 
-Claude Design turns the feature doc into screens, using the design system. Once the screens are right, it writes the handoff doc: feature doc, screens, how screens connect, and functionality.
+- Use Claude Design with the prompt from `<file name to be added>`.
+- Generate a handoff document that contains design mockups, their interaction and capabilities.
+- Move to phase 3 by sending the `feature-design-handoff.md` document to Claude Code.
 
-Gate: you review the screens.
+### Phase 3: Development
 
-### Phase 3: Engineering
-
-The whole engineering part, run in Scruffy, with the goal of finishing without you:
-
-- The review council (engineering, design, product, business) reviews what to build and how, and works out solutions to any problems.
-- The implementation plan is written and split into parallel workstreams.
-- Team agents build their workstreams.
-- Verify: screenshots compared against the designs, plus QA.
-- Final report: decisions made, deviations, and a screenshot list.
-
-Today you still agree or disagree on the council's fixes. The goal is that the decisions only show up in the report.
+- Use Claude Code with the "scruffy" plugin to analyze `feature-design-handoff.md`, review it with the engineering council, generate an implementation plan, and split it into smaller tasks that can be parallelized with their own teams.
+- Move to phase 4 by building the app on a real device.
 
 ### Phase 4: Manual verification
 
-You go through the report and the screenshot list and check that everything looks right.
+- Create the app on a real device.
+- Test thoroughly.
 
-Gate: you sign off.
-
-Only phase 1 is fully defined so far. The others get detailed one by one.
+Only phase 1 has its prompt so far. The other phases get detailed one by one.
 
 ## To add later
 
