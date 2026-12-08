@@ -45,7 +45,7 @@ Each phase's prompt is a file named `Phase{N}-{Name}Prompt.md`.
 
 ### Phase 3: Design creation
 
-- Use Claude Design with the prompt from `Phase3-DesignCreationPrompt.md` (to be written).
+- Use Claude Design, which has its own design system for each app, with the prompt from `Phase3-DesignCreationPrompt.md`. Light theme only.
 - Add the design sections to the specification: design mockups, screen interactions and screen functionality.
 - Export the design mockups as image files into the `design-mockups/` folder next to the specification and link them from the design mockups section.
 - Move to phase 4 by sending the specification to Claude Code.
@@ -61,7 +61,7 @@ Each phase's prompt is a file named `Phase{N}-{Name}Prompt.md`.
 - Create the app on a real device.
 - Test thoroughly.
 
-Phases 1 and 2 have their prompts so far. The other phases get detailed one by one.
+Phases 1 to 3 have their prompts so far. The other phases get detailed one by one.
 
 ## To add later
 
@@ -74,4 +74,5 @@ Phases 1 and 2 have their prompts so far. The other phases get detailed one by o
 
 - `Phase1-BrainstormingPrompt.md`: paste into a project's instructions for the voice brainstorm.
 - `Phase2-CodebaseCheckPrompt.md`: give to Claude Code, with the path to the specification filled in.
+- `Phase3-DesignCreationPrompt.md`: give to Claude Design together with the specification.
 - `SpecificationTemplate.md`: the headings of the specification document, grouped by the phase that fills them.
