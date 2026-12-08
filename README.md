@@ -53,6 +53,7 @@ Each phase's prompt is a file named `Phase{N}-{Name}Prompt.md`.
 ### Phase 4: Development
 
 - Run the Scruffy feature lane through `/scruffy:take`, with the specification as input.
+- Decide small council findings in the council and continue. If a finding changes the feature's purpose or capabilities, go back to phase 1 and redo the design.
 - Record what was built and what was deferred in the specification.
 - Move to phase 5 by building the app on a real device.
 
@@ -65,6 +66,7 @@ Phases 1 to 3 have their prompts so far. The other phases get detailed one by on
 
 ## To add later
 
+- **Council before design:** if councils keep sending the flow back to redo designs, move the product/business council ahead of phase 3.
 - **Scruffy input:** the councils should review the specification instead of starting from a bare idea.
 - **Feedback loop:** crashes, usage and design corrections feed the next feature and the design rules.
 - **Analytics:** event tracking, added in the first update after release.
