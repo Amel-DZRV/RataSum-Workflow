@@ -22,8 +22,9 @@ Starting point for now: an existing, working app where a feature is added or cha
 ### Phase 2: Codebase check
 
 - Use Claude Code to read the repo and check that the feature doesn't exist yet and that no existing feature already contains these functionalities.
-- Add one line to the feature overview document recording the result, for example that it was verified that nothing like this exists, or that it exists partially. This shows the step was done.
-- If the check passes, move to phase 3 with the same feature overview document, by sending it to Claude Design.
+- Add one line to the feature overview document recording the result: either that it was verified that nothing like this exists, or what already exists. This shows the step was done.
+- If nothing like it exists, move to phase 3 with the same feature overview document, by sending it to Claude Design.
+- If the feature exists fully or partially, go back to phase 1 to rework the idea. It is no longer a new idea, it is an update to an existing feature.
 
 ### Phase 3: Design creation
 
