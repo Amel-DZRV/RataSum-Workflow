@@ -13,7 +13,7 @@ Starting point for now: an existing, working app where a feature is added or cha
 
 ## The specification document
 
-One document per feature, named `{Feature-Name}-Specification.md`, with hyphens between words. Example: `Training-Auto-Progression-Engine-Specification.md`. The feature name is also the title of the document.
+One document per feature, named `{Feature-Name}-Specification.md`, with hyphens between words. Example: `Training-Auto-Progression-Engine-Specification.md`. The feature name is also the title of the document. The template is `SpecificationTemplate.md`.
 
 It grows through the phases:
 
@@ -22,7 +22,9 @@ It grows through the phases:
 - An empty section says "n/a" and is not deleted, so a skipped section looks different from a forgotten one.
 - Claude Design returns the full specification with the earlier sections copied in unchanged, and its own sections added.
 
-The template with all headings, each marked with the phase that fills it, is still to be written.
+Where it lives: the specification is committed to the repo of the app it belongs to, in `docs/features/<Feature-Name>/`. Together the specifications are the feature list of the app, and the duplicate check in phases 1 and 2 reads them.
+
+Design mockups are exported as image files into a `screens/` folder next to the specification. The specification links to them and describes each screen in a few lines of text, so it reads fine without opening the images.
 
 ## Phases
 
@@ -42,12 +44,14 @@ The template with all headings, each marked with the phase that fills it, is sti
 ### Phase 3: Design creation
 
 - Use Claude Design with the prompt from `<file name to be added>`.
-- Add the design sections to the specification: design mockups, their interaction and capabilities.
+- Add the design sections to the specification: design mockups, screen interactions and screen functionality.
+- Export the screens as image files next to the specification and link them from the design mockups section.
 - Move to phase 4 by sending the specification to Claude Code.
 
 ### Phase 4: Development
 
 - Use Claude Code with the "scruffy" plugin to analyze the specification, review it with the engineering council, generate an implementation plan, and split it into smaller tasks that can be parallelized with their own teams.
+- Record what was built and what was deferred in the specification.
 - Move to phase 5 by building the app on a real device.
 
 ### Phase 5: Manual verification
@@ -67,3 +71,4 @@ Only phase 1 has its prompt so far. The other phases get detailed one by one.
 ## Files
 
 - `BrainstormSetupPrompt.md`: paste into a project's instructions for the voice brainstorm (phase 1).
+- `SpecificationTemplate.md`: the headings of the specification document, grouped by the phase that fills them.
