@@ -8,21 +8,40 @@ Starting point for now: an existing, working app where a feature is added or cha
 
 - This repo is the source of truth. Edit it here first, then re-paste into projects.
 - Automate where it works, stay manual where it doesn't.
-- Human gates: the brainstorm, the design review, and the final report.
+- Human gates: the brainstorm, the design review, and the final manual verification.
 - Every design correction becomes a rule, so the review shrinks over time.
 
 ## Phases
 
-| # | Phase | What happens | Gate |
-|---|-------|--------------|------|
-| 1 | Ideation | Voice brainstorm in the project, point by point. Output: the feature doc. | You approve the feature doc |
-| 2 | Design | Claude Design turns the feature doc into screens, using the design system. | You review the screens |
-| 3 | Handoff | Claude Design writes the handoff doc: feature doc, screens, how screens connect, functionality. | None |
-| 4 | Review council | Scruffy: engineering, design, product and business critique the handoff and propose fixes. | You agree or disagree (later: only contested items) |
-| 5 | Implementation plan | The reviewed handoff becomes a plan split into parallel workstreams. | None |
-| 6 | Build | Team agents build their own workstreams. | None |
-| 7 | Verify | Screenshots compared against the designs, plus QA. | None |
-| 8 | Report | Decisions made, deviations, and a screenshot list for a quick check. | You review the report |
+### Phase 1: Brainstorming
+
+Voice brainstorm in the project, point by point. Output: the feature doc.
+
+Gate: you approve the feature doc.
+
+### Phase 2: Design creation
+
+Claude Design turns the feature doc into screens, using the design system. Once the screens are right, it writes the handoff doc: feature doc, screens, how screens connect, and functionality.
+
+Gate: you review the screens.
+
+### Phase 3: Engineering
+
+The whole engineering part, run in Scruffy, with the goal of finishing without you:
+
+- The review council (engineering, design, product, business) reviews what to build and how, and works out solutions to any problems.
+- The implementation plan is written and split into parallel workstreams.
+- Team agents build their workstreams.
+- Verify: screenshots compared against the designs, plus QA.
+- Final report: decisions made, deviations, and a screenshot list.
+
+Today you still agree or disagree on the council's fixes. The goal is that the decisions only show up in the report.
+
+### Phase 4: Manual verification
+
+You go through the report and the screenshot list and check that everything looks right.
+
+Gate: you sign off.
 
 Only phase 1 is fully defined so far. The others get detailed one by one.
 
