@@ -24,7 +24,7 @@ It grows through the phases:
 
 Where it lives: the specification is committed to the repo of the app it belongs to, in `docs/features/<Feature-Name>/`. Together the specifications are the feature list of the app, and the duplicate check in phases 1 and 2 reads them.
 
-Design mockups are exported as image files into a `screens/` folder next to the specification. The specification links to them and describes each screen in a few lines of text, so it reads fine without opening the images.
+Design mockups are exported as image files into a `design-mockups/` folder next to the specification. The specification links to them and describes each screen in a few lines of text, so it reads fine without opening the images.
 
 ## Phases
 
@@ -45,7 +45,7 @@ Design mockups are exported as image files into a `screens/` folder next to the 
 
 - Use Claude Design with the prompt from `<file name to be added>`.
 - Add the design sections to the specification: design mockups, screen interactions and screen functionality.
-- Export the screens as image files next to the specification and link them from the design mockups section.
+- Export the design mockups as image files into the `design-mockups/` folder next to the specification and link them from the design mockups section.
 - Move to phase 4 by sending the specification to Claude Code.
 
 ### Phase 4: Development

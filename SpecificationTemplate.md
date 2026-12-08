@@ -30,7 +30,7 @@ Codebase check (phase 2): <one line: verified nothing like this exists, or what 
 
 ### Design mockups
 
-<links to the exported screen images, plus a short text description per screen>
+<links to the exported images in design-mockups/, plus a short text description per screen>
 
 ### Screen interactions
 
